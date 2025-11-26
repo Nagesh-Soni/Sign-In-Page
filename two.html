@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email & Password Validator</title>
+    <link rel="stylesheet" href="two.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Login</h2>
+
+      <form autocomplete="on" auid="loginForm" novalidate>
+        <div class="field">
+          <input type="email" id="email" placeholder="Enter your email" />
+          <p class="error" id="err-email">Invalid email address</p>
+        </div>
+
+        <div class="field">
+          <input type="password" id="password" placeholder="Enter password" />
+          <p class="error" id="err-pass">Password must be strong .</p>
+        </div>
+
+        <button type="submit" id="btn">Validate</button>
+
+        <p id="success" class="success">Validation Successful ✔️</p>
+      </form>
+    </div>
+
+    <script src="two.js"></script>
+  </body>
+</html>
